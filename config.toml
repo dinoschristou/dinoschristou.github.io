@@ -1,4 +1,4 @@
-baseURL = 'http://dinos.tech/'
-languageCode = 'en-gb'
+baseURL = 'https://dinoschristou.github.io/'
+locale = 'en-gb'
 title = 'Dinos Christou'
 theme = "ananke"
